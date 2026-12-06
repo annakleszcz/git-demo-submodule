@@ -1,2 +1,2 @@
-# git-submodule-demo
-A small repository used to demonstrate Git submodules in the web-dev-fun project
+# git-demo-submodule
+Shared scripts for the Git submodules demo in https://github.com/akleszcz/web-dev-fun
